@@ -5,52 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Proyectos de Rafael Gómez: web, Apache y scripts Bash.">
   <title>Proyectos | Rafael Gómez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header>
-    <nav>
-      <ul>
-        <li><img src="imgs/foto.png" alt="Rafael Gómez"></li>
-        <li class="titulo-nav">System Administrator</li>
-        <li><a href="index.html">Inicio</a></li><li><a href="proyectos.html" class="activo">Proyectos</a></li><li><a href="sobremi.html">Sobre mi</a></li><li><a href="certificaciones.html">Certificaciones</a></li><li><a href="skills.html">Skills</a></li><li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="contenedor">
+      <a class="marca" href="index.html">
+        <img src="imgs/foto.png" alt="Rafael Gómez">
+        <div><strong>Rafael Gómez</strong><span>System Administrator</span></div>
+      </a>
+      <nav>
+        <ul><li><a href="index.html">Inicio</a></li><li><a href="proyectos.html" class="activo">Proyectos</a></li><li><a href="sobremi.html">Sobre mi</a></li><li><a href="certificaciones.html">Certificaciones</a></li><li><a href="skills.html">Skills</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-<h1>Mis Proyectos</h1>
+    <section class="seccion">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Proyectos</p>
+        <h1>Mis proyectos destacados</h1>
 <ul class="lista">
     <li class="tarjeta">
-        <h3>Horario de clases en HTML</h3>
-        <p>Tabla responsive con mi horario semanal creada usando HTML5 y CSS3, adaptable a diferentes dispositivos.</p>
-        <img src="imgs/horario.png" alt="Captura del horario">
+        <h3>Clúster de alta disponibilidad</h3>
+        <p>Proyecto de fin de ciclo en grupo: clúster de alta disponibilidad con Proxmox, HAProxy y Keepalived.</p>
     </li>
     <li class="tarjeta">
-        <h3>Mi primera página web personal</h3>
-        <p>Portfolio básico con navegación, secciones organizadas y diseño responsive siguiendo estándares web.</p>
+        <h3>WordPress con Docker Compose</h3>
+        <p>Web WordPress propia desplegada con Docker Compose en una máquina virtual Debian.</p>
+    </li>
+    <li class="tarjeta">
+        <h3>Anhedonia</h3>
+        <p>Web personal para volver a disfrutar de los videojuegos, desarrollada con Supabase y la API de IGDB.</p>
     </li>
     <li class="tarjeta">
         <h3>Servidor web con Apache</h3>
         <p>Instalación y configuración de servidor Apache en Ubuntu Server 22.04 con sitios virtuales.</p>
     </li>
     <li class="tarjeta">
-        <h3>Formulario de contacto</h3>
-        <p>Formulario HTML con validación básica y estilos CSS personalizados.</p>
-    </li>
-    <li class="tarjeta">
         <h3>Script de backup automatizado</h3>
         <p>Script en Bash para automatizar copias de seguridad de archivos importantes del sistema.</p>
     </li>
 </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>Creado por Rafael Gómez | Última actualización: Diciembre 2025</p>
-    <p>
-      <a href="https://www.linkedin.com/in/rafael-gomez-90a2a73a0/" target="_blank" rel="noopener">LinkedIn</a> |
-      <a href="https://github.com/raf4gs" target="_blank" rel="noopener">GitHub</a>
-    </p>
+    <p><a href="https://www.linkedin.com/in/rafael-gomez-90a2a73a0/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com/raf4gs" target="_blank" rel="noopener">GitHub</a></p>
   </footer>
 </body>
 </html>
