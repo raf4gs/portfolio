@@ -17,4 +17,4 @@ HTML, CSS y JavaScript. Publicado con GitHub Pages.
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/rafael-gomez-90a2a73a0/) · [GitHub](https://github.com/raf4gs)
+[LinkedIn](https://www.linkedin.com/in/rafael-g%C3%B3mez-serrano-90a2a73a0/) · [GitHub](https://github.com/raf4gs)
