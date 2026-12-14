@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Rafael Gómez Serrano, técnico superior en ASIR en busca de su primera oportunidad como Administrador de Sistemas Júnior.">
+  <title>Rafael Gómez | System Administrator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor">
+      <a class="marca" href="#inicio">
+        <img src="imgs/foto.png" alt="Rafael Gómez">
+        <div><strong>Rafael Gómez</strong><span>System Administrator</span></div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobremi">Sobre mi</a></li>
+          <!-- <li><a href="#certificaciones">Certificaciones</a></li> -->
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="contenedor">
+        <h1>Rafael Gómez</h1>
+        <p class="subtitulo">Administrador de Sistemas Júnior</p>
+        <div class="botones">
+          <a href="https://www.linkedin.com/in/rafael-gomez-90a2a73a0/" target="_blank" rel="noopener" class="boton-social">LinkedIn →</a>
+          <a href="https://github.com/raf4gs" target="_blank" rel="noopener" class="boton-social">GitHub →</a>
+        </div>
+        <div class="etiquetas">
+          <span>Linux</span><span>Windows Server</span><span>Redes TCP/IP</span><span>Proxmox</span><span>Docker</span><span>Bash</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="proyectos">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Proyectos</p>
+        <h2>Mis proyectos destacados</h2>
+        <div class="filtros">
+          <button class="activo" data-filtro="todos">Todos</button>
+          <button data-filtro="infra">Infraestructura</button>
+          <button data-filtro="web">Web</button>
+          <button data-filtro="scripting">Scripting</button>
+        </div>
+        <article class="proyecto" data-cat="infra">
+          <p class="tipo">Infraestructura</p>
+          <h3>Clúster de alta disponibilidad</h3>
+          <p>Proyecto de fin de ciclo en grupo: clúster de alta disponibilidad para que los servicios sigan funcionando aunque falle un servidor.</p>
+          <div class="tags"><span>Proxmox</span><span>HAProxy</span><span>Keepalived</span></div>
+        </article>
+        <article class="proyecto" data-cat="web">
+          <p class="tipo">Web</p>
+          <h3>WordPress con Docker Compose</h3>
+          <p>Web WordPress propia desplegada con Docker Compose en una máquina virtual Debian.</p>
+          <div class="tags"><span>WordPress</span><span>Docker Compose</span><span>Debian</span></div>
+        </article>
+        <article class="proyecto" data-cat="web">
+          <p class="tipo">Web</p>
+          <h3>Anhedonia</h3>
+          <p>Web personal para volver a disfrutar de los videojuegos, desarrollada con Supabase y la API de IGDB.</p>
+          <div class="tags"><span>Supabase</span><span>IGDB</span><span>HTML/CSS/JS</span></div>
+        </article>
+        <article class="proyecto" data-cat="infra">
+          <p class="tipo">Infraestructura</p>
+          <h3>Servidor web con Apache</h3>
+          <p>Instalación y configuración de un servidor Apache en Ubuntu Server 22.04 con sitios virtuales.</p>
+          <div class="tags"><span>Apache</span><span>Ubuntu Server</span></div>
+        </article>
+        <article class="proyecto" data-cat="scripting">
+          <p class="tipo">Scripting</p>
+          <h3>Script de backup automatizado</h3>
+          <p>Script en Bash para automatizar copias de seguridad de archivos importantes del sistema.</p>
+          <div class="tags"><span>Bash</span><span>Linux</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion alt" id="sobremi">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Sobre mí</p>
+        <h2>Rafael Gómez Serrano</h2>
+        <div class="dos-columnas">
+          <div>
+            <p>
+              Soy Rafael Gómez Serrano, técnico superior recién titulado en Administración de Sistemas Informáticos en Red.
+              Durante mi formación he adquirido conocimientos en administración de sistemas, redes y soporte informático,
+              que he podido aplicar en un entorno real durante mis prácticas.
+            </p>
+            <p>
+              Actualmente busco mi primera oportunidad profesional como Administrador de Sistemas Júnior,
+              donde pueda seguir aprendiendo y desarrollándome dentro del sector tecnológico.
+            </p>
+          </div>
+          <div class="tarjeta">
+            <h3>Técnico Superior en ASIR</h3>
+            <p>Título de Técnico Superior en Administración de Sistemas Informáticos en Red · IES Gran Capitán.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    Cuando tengas certificaciones, borra estas marcas de comentario y la de la línea del menú:
+    <section class="seccion" id="certificaciones">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Certificaciones</p>
+        <h2>Mis certificaciones</h2>
+        <div class="rejilla">
+          <div class="tarjeta"><h3>Nombre de la certificación</h3><p>Descripción breve.</p></div>
+        </div>
+      </div>
+    </section>
+    -->
+
+    <section class="seccion" id="skills">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Skills</p>
+        <h2>Mis habilidades</h2>
+        <div class="rejilla">
+        <div class="tarjeta"><h3>Linux / Ubuntu</h3><p>Gestión de usuarios, permisos, servicios y comandos básicos.</p><p class="nivel">Nivel intermedio</p></div>
+        <div class="tarjeta"><h3>Windows Server</h3><p>Active Directory, gestión de usuarios y políticas de grupo.</p><p class="nivel">Nivel básico</p></div>
+        <div class="tarjeta"><h3>Redes TCP/IP</h3><p>Configuración de routers, switches y VLANs.</p><p class="nivel">Nivel intermedio</p></div>
+        <div class="tarjeta"><h3>Bash / PowerShell</h3><p>Scripts de automatización de tareas.</p><p class="nivel">Nivel básico</p></div>
+        <div class="tarjeta"><h3>MariaDB / MySQL</h3><p>Gestión de bases de datos y consultas SQL.</p><p class="nivel">Nivel básico</p></div>
+        <div class="tarjeta"><h3>HTML y CSS</h3><p>Diseño responsive y maquetación web.</p><p class="nivel">Nivel intermedio</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion alt" id="contacto">
+      <div class="contenedor">
+        <p class="etiqueta-seccion">Contacto</p>
+        <h2>Contáctame</h2>
+        <div class="formulario">
+          <form>
+            <input type="text" placeholder="Tu nombre">
+            <input type="email" placeholder="Tu email">
+            <textarea placeholder="Tu mensaje..."></textarea>
+            <button type="submit" class="boton-enviar">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Creado por Rafael Gómez | Última actualización: Diciembre 2026</p>
+    <p><a href="https://www.linkedin.com/in/rafael-gomez-90a2a73a0/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com/raf4gs" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script>
+    // Filtro de proyectos
+    document.querySelectorAll(".filtros button").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        document.querySelectorAll(".filtros button").forEach(function (b) { b.classList.remove("activo"); });
+        boton.classList.add("activo");
+        var filtro = boton.dataset.filtro;
+        document.querySelectorAll(".proyecto").forEach(function (p) {
+          p.classList.toggle("oculto", filtro !== "todos" && p.dataset.cat !== filtro);
+        });
+      });
+    });
+
+    // Marca en el menú la sección que estás viendo
+    var enlaces = document.querySelectorAll("nav a");
+    var observador = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (e.isIntersecting) {
+          enlaces.forEach(function (a) {
+            a.classList.toggle("activo", a.getAttribute("href") === "#" + e.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    document.querySelectorAll("section[id]").forEach(function (s) { observador.observe(s); });
+  </script>
+</body>
+</html>
